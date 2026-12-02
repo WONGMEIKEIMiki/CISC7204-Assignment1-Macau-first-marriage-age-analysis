@@ -109,8 +109,6 @@ This project was completed as a two-person group assignment by:
 - Zhu Kerui
 - Wong Mei Kei
 
-For further details about the original project plan and collaboration, please refer to the [Preliminary Project Proposal](./CISC7204-Assgn01-MC64212-PreliminaryProjectProposal.pdf).
-
 ---
 
 ## Repository Structure
@@ -129,7 +127,6 @@ macau-first-marriage-age-analysis/
 ├── CISC7204-Assgn01-MC64212-PreliminaryProjectProposal.pdf
 ├── README.md
 ├── requirements.txt
-└── .gitignore
 ```
 
 ---
