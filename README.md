@@ -29,8 +29,6 @@ This project investigates whether the age of first marriage in Macau was delayed
 
 The analysis was completed in Python using Pandas, Matplotlib, and Seaborn. The workflow includes data preparation, exploratory data analysis, and three visualizations that present long-term changes in first-marriage patterns.
 
-> **Project type:** Two-person group assignment for CISC7204 Data Science and Data Visualization
-
 ### Research Question
 
 > **Is the age of first marriage in Macau delayed?**
@@ -143,6 +141,42 @@ macau-first-marriage-age-analysis/
 
 ---
 
+## Reproducing the Analysis
+
+### Requirements
+
+- Python 3.10 or later
+- Jupyter Notebook
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Included Data
+
+The analysis uses the following processed datasets:
+
+- `data/Macau_Marriages.xlsx`
+- `data/Median.xlsx`
+
+### Running the Analysis
+
+1. Download or clone this repository.
+2. Open Jupyter Notebook.
+3. Open `notebooks/Macau_Marriages.ipynb`.
+4. Run all cells from top to bottom.
+5. Confirm that the three project visualizations are generated in the `figures/` folder.
+
+Expected outputs include:
+
+- `figures/fig1_median_age_first_marriage.png`
+- `figures/fig2_bride_first_marriage_heatmap.png`
+- `figures/fig3_groom_first_marriage_heatmap.png`
+
+---
+
 ## Data Sources
 
 This project uses official public data from the following sources:
@@ -154,6 +188,16 @@ This project uses official public data from the following sources:
 2. **Statistics and Census Service of the Macao SAR Government — Demographic Statistics**  
    Provides annual marriage registration data by marriage type, spouse category, and age group.  
    [View official data](https://www.dsec.gov.mo/zh-MO/Statistic?id=101)
+
+---
+
+### Data Usage and Permissions
+
+This project uses publicly accessible official statistics published by the Macau Women's Statistical Database and the Statistics and Census Service of the Macao SAR Government.
+
+The original data providers retain ownership of the published statistics. The data are used in this repository for educational analysis and visualization. Users should consult the official source websites for current attribution, reproduction, and reuse conditions before reusing or redistributing the data.
+
+The processed Excel files were created for the submitted course analysis and are not presented as independently collected primary data.
 
 ---
 
